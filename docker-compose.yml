@@ -18,3 +18,5 @@ services:
       - /tmp:size=16m,mode=1777
     ports:
       - "127.0.0.1:4321:4321"
+    labels:
+      dev.dozzle.url: https://carterrows.ca
