@@ -168,7 +168,7 @@ export async function GET(context: APIContext): Promise<Response> {
   buckets.set(clientIp, currentBucket);
   const rateLimitHeaders = buildRateLimitHeaders(currentBucket, now);
 
-  let resumeFile: Buffer;
+  let resumeFile: Buffer<ArrayBuffer>;
   try {
     resumeFile = await readFile(RESUME_PATH);
   } catch {

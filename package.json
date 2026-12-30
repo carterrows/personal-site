@@ -10,10 +10,16 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/node": "^11.2.1",
+    "@astrojs/node": "^11.2.3",
     "@tailwindcss/vite": "4.3.3",
-    "astro": "^7.5.2",
+    "astro": "^7.5.5",
     "tailwindcss": "4.3.3"
+  },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
